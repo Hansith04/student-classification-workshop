@@ -1,3 +1,4 @@
+# Train and evaluate the Logistic Regression classification model.
 from pathlib import Path
 import pandas as pd
 import joblib
