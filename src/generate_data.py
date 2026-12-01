@@ -1,3 +1,4 @@
+# Generate synthetic student data for binary classification.
 from pathlib import Path
 import numpy as np
 import pandas as pd
