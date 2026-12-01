@@ -14,3 +14,4 @@ python src/predict.py
 ```
 
 The training script uses an 80/20 stratified train/test split, reports test metrics and creates `models/model.pkl`. Retrain locally before predicting to avoid serialized-model version incompatibilities. Only load model files you trust.
+Tested by Hansith.
